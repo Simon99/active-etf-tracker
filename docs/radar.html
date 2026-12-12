@@ -139,64 +139,519 @@ function setupFilterTabs(tabsId, tableId) {
 }
 </script>
 </head><body>
-<nav><span class="nav-links"><a href="index.html" class="">總覽</a> <a href="daily.html" class="">每日快照</a> <a href="changes.html" class="">持股異動</a> <a href="overlap.html" class="">持股重疊</a> <a href="momentum.html" class="">同步加碼</a> <a href="radar.html" class="cur">新增/賣出雷達</a></span><span class="freshness" data-build-utc="2026-12-11T10:50:43+00:00">●</span></nav>
+<nav><span class="nav-links"><a href="index.html" class="">總覽</a> <a href="daily.html" class="">每日快照</a> <a href="changes.html" class="">持股異動</a> <a href="overlap.html" class="">持股重疊</a> <a href="momentum.html" class="">同步加碼</a> <a href="radar.html" class="cur">新增/賣出雷達</a></span><span class="freshness" data-build-utc="2026-12-12T02:44:30+00:00">●</span></nav>
 <h1>新增 / 賣出雷達</h1>
 
-<p class="mute" style="margin:-8px 0 16px">全部 21 檔主動式 ETF · 比對 2026-12-10 → 2026-12-11</p>
+<p class="mute" style="margin:-8px 0 16px">全部 13 檔主動式 ETF · 比對 2026-12-11 → 2026-12-12</p>
 <h2>🟢 新增雷達</h2>
 <div class="metric-grid">
-<div class="metric pos"><div class="label"><span>🟢</span> 有新增的 ETF</div><span class="v">4 檔</span></div>
-<div class="metric pos"><div class="label">新增個股筆數</div><span class="v">4 筆</span></div>
+<div class="metric pos"><div class="label"><span>🟢</span> 有新增的 ETF</div><span class="v">0 檔</span></div>
+<div class="metric pos"><div class="label">新增個股筆數</div><span class="v">0 筆</span></div>
 <div class="metric info"><div class="label"><span>🎯</span> 多家同步新增</div><span class="v">0 檔</span><div class="sub">≥ 2 家 ETF 同時新增</div></div>
 </div>
-<h3>各 ETF 新增明細</h3>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:10px">
-<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00401A.html" style="font-weight:600">00401A</a> <span class="mute" style="font-size:12px">主動摩根台灣鑫收</span></div><span class="pill pill-add">+1 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
-<a href="stocks/3661.html" class="tag" style="background:rgba(63,185,80,.1);color:#3fb950;border:1px solid rgba(63,185,80,.2)">3661 世芯-KY <span class="mute">+0.91%</span></a>
-</div></div>
-<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00991A.html" style="font-weight:600">00991A</a> <span class="mute" style="font-size:12px">主動復華未來50</span></div><span class="pill pill-add">+1 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
-<a href="stocks/1216.html" class="tag" style="background:rgba(63,185,80,.1);color:#3fb950;border:1px solid rgba(63,185,80,.2)">1216 統一企業 <span class="mute">+0.00%</span></a>
-</div></div>
-<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00994A.html" style="font-weight:600">00994A</a> <span class="mute" style="font-size:12px">主動第一金台股優</span></div><span class="pill pill-add">+1 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
-<a href="stocks/4904.html" class="tag" style="background:rgba(63,185,80,.1);color:#3fb950;border:1px solid rgba(63,185,80,.2)">4904 遠傳 <span class="mute">+0.26%</span></a>
-</div></div>
-<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00995A.html" style="font-weight:600">00995A</a> <span class="mute" style="font-size:12px">主動中信台灣卓越</span></div><span class="pill pill-add">+1 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
-<a href="stocks/6147.html" class="tag" style="background:rgba(63,185,80,.1);color:#3fb950;border:1px solid rgba(63,185,80,.2)">6147 頎邦科技 <span class="mute">+0.14%</span></a>
-</div></div>
-</div>
+<div class="banner">本日無新增。</div>
 <h2 style="margin-top:32px">🔴 賣出雷達</h2>
 <div class="metric-grid">
 <div class="metric warn"><div class="label"><span>🔴</span> 有減碼的 ETF</div><span class="v">10 檔</span></div>
-<div class="metric neg"><div class="label">移除個股</div><span class="v">6 筆</span><div class="sub">完全出清</div></div>
-<div class="metric warn"><div class="label">減持個股</div><span class="v">22 筆</span><div class="sub">股數降低</div></div>
-<div class="metric info"><div class="label"><span>🎯</span> 多家同步減碼</div><span class="v">2 檔</span><div class="sub">≥ 2 家 ETF 同時</div></div>
+<div class="metric neg"><div class="label">移除個股</div><span class="v">447 筆</span><div class="sub">完全出清</div></div>
+<div class="metric warn"><div class="label">減持個股</div><span class="v">0 筆</span><div class="sub">股數降低</div></div>
+<div class="metric info"><div class="label"><span>🎯</span> 多家同步減碼</div><span class="v">95 檔</span><div class="sub">≥ 2 家 ETF 同時</div></div>
 </div>
 <h3 style="color:#f85149">多家同步減碼 (≥ 2 家，含出清 + 減持)</h3>
 <table class="sortable"><thead><tr><th>排名</th><th>共幾家</th><th>個股</th><th>名稱</th><th>視覺</th></tr></thead><tbody>
-<tr><td>#1</td><td><b style="color:#f85149">3</b> 家</td><td><a href="stocks/2368.html">2368</a></td><td>金像電子</td><td><div class="bar-cell"><span class="bar" style="width:200px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">3 ETF</span></div></td></tr>
-<tr><td>#2</td><td><b style="color:#f85149">2</b> 家</td><td><a href="stocks/2330.html">2330</a></td><td>台積電</td><td><div class="bar-cell"><span class="bar" style="width:133px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">2 ETF</span></div></td></tr>
+<tr><td>#1</td><td><b style="color:#f85149">7</b> 家</td><td><a href="stocks/3665.html">3665</a></td><td>貿聯控股（BizLink Holding In</td><td><div class="bar-cell"><span class="bar" style="width:200px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">7 ETF</span></div></td></tr>
+<tr><td>#2</td><td><b style="color:#f85149">7</b> 家</td><td><a href="stocks/3653.html">3653</a></td><td>健策精密工業</td><td><div class="bar-cell"><span class="bar" style="width:200px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">7 ETF</span></div></td></tr>
+<tr><td>#3</td><td><b style="color:#f85149">7</b> 家</td><td><a href="stocks/3037.html">3037</a></td><td>欣興電子</td><td><div class="bar-cell"><span class="bar" style="width:200px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">7 ETF</span></div></td></tr>
+<tr><td>#4</td><td><b style="color:#f85149">7</b> 家</td><td><a href="stocks/3017.html">3017</a></td><td>奇鋐科技</td><td><div class="bar-cell"><span class="bar" style="width:200px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">7 ETF</span></div></td></tr>
+<tr><td>#5</td><td><b style="color:#f85149">7</b> 家</td><td><a href="stocks/2454.html">2454</a></td><td>聯發科技</td><td><div class="bar-cell"><span class="bar" style="width:200px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">7 ETF</span></div></td></tr>
+<tr><td>#6</td><td><b style="color:#f85149">7</b> 家</td><td><a href="stocks/2383.html">2383</a></td><td>台光電子材料</td><td><div class="bar-cell"><span class="bar" style="width:200px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">7 ETF</span></div></td></tr>
+<tr><td>#7</td><td><b style="color:#f85149">7</b> 家</td><td><a href="stocks/2368.html">2368</a></td><td>金像電子（股）公司</td><td><div class="bar-cell"><span class="bar" style="width:200px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">7 ETF</span></div></td></tr>
+<tr><td>#8</td><td><b style="color:#f85149">7</b> 家</td><td><a href="stocks/2345.html">2345</a></td><td>智邦科技</td><td><div class="bar-cell"><span class="bar" style="width:200px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">7 ETF</span></div></td></tr>
+<tr><td>#9</td><td><b style="color:#f85149">7</b> 家</td><td><a href="stocks/2330.html">2330</a></td><td>台灣積體電路製造</td><td><div class="bar-cell"><span class="bar" style="width:200px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">7 ETF</span></div></td></tr>
+<tr><td>#10</td><td><b style="color:#f85149">7</b> 家</td><td><a href="stocks/2308.html">2308</a></td><td>台達電子工業</td><td><div class="bar-cell"><span class="bar" style="width:200px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">7 ETF</span></div></td></tr>
+<tr><td>#11</td><td><b style="color:#f85149">6</b> 家</td><td><a href="stocks/6669.html">6669</a></td><td>緯穎科技服務</td><td><div class="bar-cell"><span class="bar" style="width:171px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">6 ETF</span></div></td></tr>
+<tr><td>#12</td><td><b style="color:#f85149">6</b> 家</td><td><a href="stocks/6223.html">6223</a></td><td>旺矽科技</td><td><div class="bar-cell"><span class="bar" style="width:171px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">6 ETF</span></div></td></tr>
+<tr><td>#13</td><td><b style="color:#f85149">6</b> 家</td><td><a href="stocks/3711.html">3711</a></td><td>日月光投控</td><td><div class="bar-cell"><span class="bar" style="width:171px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">6 ETF</span></div></td></tr>
+<tr><td>#14</td><td><b style="color:#f85149">6</b> 家</td><td><a href="stocks/3231.html">3231</a></td><td>緯創</td><td><div class="bar-cell"><span class="bar" style="width:171px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">6 ETF</span></div></td></tr>
+<tr><td>#15</td><td><b style="color:#f85149">6</b> 家</td><td><a href="stocks/3044.html">3044</a></td><td>健鼎科技</td><td><div class="bar-cell"><span class="bar" style="width:171px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">6 ETF</span></div></td></tr>
+<tr><td>#16</td><td><b style="color:#f85149">6</b> 家</td><td><a href="stocks/3008.html">3008</a></td><td>大立光電</td><td><div class="bar-cell"><span class="bar" style="width:171px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">6 ETF</span></div></td></tr>
+<tr><td>#17</td><td><b style="color:#f85149">6</b> 家</td><td><a href="stocks/2408.html">2408</a></td><td>南亞科</td><td><div class="bar-cell"><span class="bar" style="width:171px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">6 ETF</span></div></td></tr>
+<tr><td>#18</td><td><b style="color:#f85149">6</b> 家</td><td><a href="stocks/2059.html">2059</a></td><td>川湖科技</td><td><div class="bar-cell"><span class="bar" style="width:171px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">6 ETF</span></div></td></tr>
+<tr><td>#19</td><td><b style="color:#f85149">6</b> 家</td><td><a href="stocks/1303.html">1303</a></td><td>南亞塑膠工業</td><td><div class="bar-cell"><span class="bar" style="width:171px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">6 ETF</span></div></td></tr>
+<tr><td>#20</td><td><b style="color:#f85149">5</b> 家</td><td><a href="stocks/8046.html">8046</a></td><td>南亞電路板</td><td><div class="bar-cell"><span class="bar" style="width:142px;background:linear-gradient(90deg,#f85149,#d29922)"></span><span class="mute" style="font-size:11px">5 ETF</span></div></td></tr>
 </tbody></table>
 <h3>各 ETF 出清明細</h3>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:10px">
-<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00403A.html" style="font-weight:600">00403A</a> <span class="mute" style="font-size:12px">主動統一升級50</span></div><span class="pill pill-cut">-1 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
-<a href="stocks/6488.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6488 環球晶 <span class="mute">原 0.11%</span></a>
+<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00400A.html" style="font-weight:600">00400A</a> <span class="mute" style="font-size:12px">主動國泰動能高息</span></div><span class="pill pill-cut">-57 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
+<a href="stocks/2330.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2330 台積電 <span class="mute">原 10.24%</span></a>
+<a href="stocks/2454.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2454 聯發科 <span class="mute">原 7.58%</span></a>
+<a href="stocks/2383.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2383 台光電 <span class="mute">原 6.53%</span></a>
+<a href="stocks/3017.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3017 奇鋐 <span class="mute">原 4.75%</span></a>
+<a href="stocks/3653.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3653 健策 <span class="mute">原 4.63%</span></a>
+<a href="stocks/3044.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3044 健鼎 <span class="mute">原 4.54%</span></a>
+<a href="stocks/2059.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2059 川湖 <span class="mute">原 4.23%</span></a>
+<a href="stocks/3661.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3661 世芯-KY <span class="mute">原 3.98%</span></a>
+<a href="stocks/3037.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3037 欣興 <span class="mute">原 3.51%</span></a>
+<a href="stocks/6223.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6223 旺矽 <span class="mute">原 3.24%</span></a>
+<a href="stocks/5274.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">5274 信驊 <span class="mute">原 3.20%</span></a>
+<a href="stocks/3665.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3665 貿聯-KY <span class="mute">原 2.82%</span></a>
+<a href="stocks/2345.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2345 智邦 <span class="mute">原 2.52%</span></a>
+<a href="stocks/3529.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3529 力旺 <span class="mute">原 2.31%</span></a>
+<a href="stocks/2368.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2368 金像電 <span class="mute">原 2.27%</span></a>
+<a href="stocks/6278.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6278 台表科 <span class="mute">原 1.84%</span></a>
+<a href="stocks/2308.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2308 台達電 <span class="mute">原 1.64%</span></a>
+<a href="stocks/3533.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3533 LotesCoLtd <span class="mute">原 1.62%</span></a>
+<a href="stocks/3711.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3711 日月光投控 <span class="mute">原 1.46%</span></a>
+<a href="stocks/2891.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2891 中信金 <span class="mute">原 1.39%</span></a>
+<a href="stocks/3036.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3036 文曄 <span class="mute">原 1.30%</span></a>
+<a href="stocks/6488.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6488 環球晶 <span class="mute">原 1.25%</span></a>
+<a href="stocks/6187.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6187 萬潤 <span class="mute">原 1.24%</span></a>
+<a href="stocks/1303.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1303 南亞 <span class="mute">原 1.21%</span></a>
+<a href="stocks/3008.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3008 大立光 <span class="mute">原 1.01%</span></a>
+<a href="stocks/2301.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2301 光寶科 <span class="mute">原 0.99%</span></a>
+<a href="stocks/3023.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3023 信邦 <span class="mute">原 0.94%</span></a>
+<a href="stocks/2449.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2449 京元電子 <span class="mute">原 0.91%</span></a>
+<a href="stocks/3231.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3231 緯創 <span class="mute">原 0.89%</span></a>
+<a href="stocks/2313.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2313 華通 <span class="mute">原 0.88%</span></a>
+<a href="stocks/2360.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2360 致茂 <span class="mute">原 0.79%</span></a>
+<a href="stocks/3081.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3081 聯亞 <span class="mute">原 0.75%</span></a>
+<a href="stocks/6285.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6285 啟碁 <span class="mute">原 0.75%</span></a>
+<a href="stocks/7769.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">7769 鴻勁 <span class="mute">原 0.74%</span></a>
+<a href="stocks/6515.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6515 穎崴 <span class="mute">原 0.71%</span></a>
+<a href="stocks/6805.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6805 富世達 <span class="mute">原 0.68%</span></a>
+<a href="stocks/2881.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2881 富邦金 <span class="mute">原 0.57%</span></a>
+<a href="stocks/1477.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1477 聚陽 <span class="mute">原 0.56%</span></a>
+<a href="stocks/2395.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2395 研華 <span class="mute">原 0.55%</span></a>
+<a href="stocks/3702.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3702 大聯大 <span class="mute">原 0.49%</span></a>
+<a href="stocks/5347.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">5347 世界先進 <span class="mute">原 0.49%</span></a>
+<a href="stocks/6257.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6257 SigurdMicroelectronics <span class="mute">原 0.47%</span></a>
+<a href="stocks/3596.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3596 智易 <span class="mute">原 0.44%</span></a>
+<a href="stocks/3293.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3293 鈊象 <span class="mute">原 0.38%</span></a>
+<a href="stocks/2606.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2606 裕民 <span class="mute">原 0.35%</span></a>
+<a href="stocks/4958.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">4958 臻鼎-KY <span class="mute">原 0.31%</span></a>
+<a href="stocks/5434.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">5434 崇越 <span class="mute">原 0.30%</span></a>
+<a href="stocks/6271.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6271 同欣電 <span class="mute">原 0.26%</span></a>
+<a href="stocks/3167.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3167 大量 <span class="mute">原 0.25%</span></a>
+<a href="stocks/6121.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6121 新普 <span class="mute">原 0.18%</span></a>
+<a href="stocks/6147.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6147 頎邦 <span class="mute">原 0.14%</span></a>
+<a href="stocks/3264.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3264 欣銓 <span class="mute">原 0.11%</span></a>
+<a href="stocks/1476.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1476 儒鴻 <span class="mute">原 0.10%</span></a>
+<a href="stocks/6669.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6669 緯穎 <span class="mute">原 0.10%</span></a>
+<a href="stocks/2637.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2637 慧洋-KY <span class="mute">原 0.09%</span></a>
+<a href="stocks/9939.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">9939 宏全 <span class="mute">原 0.08%</span></a>
+<a href="stocks/1215.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1215 卜蜂 <span class="mute">原 0.07%</span></a>
 </div></div>
-<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00985A.html" style="font-weight:600">00985A</a> <span class="mute" style="font-size:12px">主動野村台灣50</span></div><span class="pill pill-cut">-2 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
-<a href="stocks/1504.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1504 東元電機 <span class="mute">原 0.51%</span></a>
-<a href="stocks/1301.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1301 台灣塑膠工業 <span class="mute">原 0.10%</span></a>
+<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00980A.html" style="font-weight:600">00980A</a> <span class="mute" style="font-size:12px">主動野村臺灣優選</span></div><span class="pill pill-cut">-47 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
+<a href="stocks/2330.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2330 台灣積體電路製造 <span class="mute">原 10.63%</span></a>
+<a href="stocks/2454.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2454 聯發科技 <span class="mute">原 6.49%</span></a>
+<a href="stocks/2383.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2383 台光電子材料 <span class="mute">原 5.87%</span></a>
+<a href="stocks/1303.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1303 南亞塑膠工業 <span class="mute">原 4.53%</span></a>
+<a href="stocks/2059.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2059 川湖科技 <span class="mute">原 3.47%</span></a>
+<a href="stocks/3653.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3653 健策精密工業 <span class="mute">原 3.18%</span></a>
+<a href="stocks/6213.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6213 聯茂電子 <span class="mute">原 3.15%</span></a>
+<a href="stocks/3037.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3037 欣興電子 <span class="mute">原 3.08%</span></a>
+<a href="stocks/2317.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2317 鴻海精密工業 <span class="mute">原 3.05%</span></a>
+<a href="stocks/2308.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2308 台達電子工業 <span class="mute">原 2.71%</span></a>
+<a href="stocks/3044.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3044 健鼎科技 <span class="mute">原 2.66%</span></a>
+<a href="stocks/3711.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3711 日月光投資控股 <span class="mute">原 2.65%</span></a>
+<a href="stocks/3017.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3017 奇鋐科技 <span class="mute">原 2.52%</span></a>
+<a href="stocks/3443.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3443 創意電子 <span class="mute">原 2.45%</span></a>
+<a href="stocks/2408.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2408 南亞科技 <span class="mute">原 2.19%</span></a>
+<a href="stocks/2368.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2368 金像電子（股）公司 <span class="mute">原 1.96%</span></a>
+<a href="stocks/3008.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3008 大立光電 <span class="mute">原 1.89%</span></a>
+<a href="stocks/3231.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3231 緯創資通 <span class="mute">原 1.84%</span></a>
+<a href="stocks/3081.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3081 聯亞光電工業 <span class="mute">原 1.75%</span></a>
+<a href="stocks/2891.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2891 中國信託金融控股 <span class="mute">原 1.66%</span></a>
+<a href="stocks/5274.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">5274 信驊科技 <span class="mute">原 1.60%</span></a>
+<a href="stocks/2344.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2344 華邦電子 <span class="mute">原 1.46%</span></a>
+<a href="stocks/2382.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2382 廣達電腦 <span class="mute">原 1.45%</span></a>
+<a href="stocks/7769.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">7769 鴻勁精密 <span class="mute">原 1.45%</span></a>
+<a href="stocks/2884.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2884 玉山金融控股 <span class="mute">原 1.42%</span></a>
+<a href="stocks/6223.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6223 旺矽科技 <span class="mute">原 1.37%</span></a>
+<a href="stocks/2303.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2303 聯華電子 <span class="mute">原 1.33%</span></a>
+<a href="stocks/6274.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6274 台燿科技 <span class="mute">原 1.32%</span></a>
+<a href="stocks/3189.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3189 景碩科技 <span class="mute">原 1.23%</span></a>
+<a href="stocks/2376.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2376 技嘉科技 <span class="mute">原 1.17%</span></a>
+<a href="stocks/2345.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2345 智邦科技 <span class="mute">原 1.08%</span></a>
+<a href="stocks/3036.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3036 文曄科技 <span class="mute">原 1.04%</span></a>
+<a href="stocks/8046.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8046 南亞電路板 <span class="mute">原 0.97%</span></a>
+<a href="stocks/3026.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3026 禾伸堂企業 <span class="mute">原 0.94%</span></a>
+<a href="stocks/3529.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3529 力旺電子 <span class="mute">原 0.85%</span></a>
+<a href="stocks/6669.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6669 緯穎科技服務 <span class="mute">原 0.79%</span></a>
+<a href="stocks/2360.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2360 致茂電子 <span class="mute">原 0.78%</span></a>
+<a href="stocks/2327.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2327 國巨 <span class="mute">原 0.74%</span></a>
+<a href="stocks/6515.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6515 穎崴科技 <span class="mute">原 0.74%</span></a>
+<a href="stocks/8299.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8299 群聯電子 <span class="mute">原 0.71%</span></a>
+<a href="stocks/3264.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3264 欣銓科技 <span class="mute">原 0.68%</span></a>
+<a href="stocks/3665.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3665 貿聯控股（BizLink Holding In <span class="mute">原 0.64%</span></a>
+<a href="stocks/3293.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3293 鈊象電子 <span class="mute">原 0.61%</span></a>
+<a href="stocks/7751.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">7751 竑騰科技 <span class="mute">原 0.54%</span></a>
+<a href="stocks/6805.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6805 富世達 <span class="mute">原 0.53%</span></a>
+<a href="stocks/8996.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8996 高力熱處理工業 <span class="mute">原 0.49%</span></a>
+<a href="stocks/5904.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">5904 寶雅國際 <span class="mute">原 0.10%</span></a>
 </div></div>
-<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00987A.html" style="font-weight:600">00987A</a> <span class="mute" style="font-size:12px">主動台新優勢成長</span></div><span class="pill pill-cut">-1 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
-<a href="stocks/2368.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2368 金像電 <span class="mute">原 2.52%</span></a>
+<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00984A.html" style="font-weight:600">00984A</a> <span class="mute" style="font-size:12px">主動安聯台灣高息</span></div><span class="pill pill-cut">-87 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
+<a href="stocks/3443.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3443 創意電子 <span class="mute">原 3.54%</span></a>
+<a href="stocks/2454.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2454 聯發科 <span class="mute">原 3.43%</span></a>
+<a href="stocks/2603.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2603 長榮海運 <span class="mute">原 3.09%</span></a>
+<a href="stocks/1303.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1303 南亞 <span class="mute">原 2.90%</span></a>
+<a href="stocks/6505.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6505 台塑石化 <span class="mute">原 2.83%</span></a>
+<a href="stocks/2330.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2330 台積電 <span class="mute">原 2.77%</span></a>
+<a href="stocks/2618.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2618 長榮航 <span class="mute">原 2.77%</span></a>
+<a href="stocks/3711.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3711 日月光投控 <span class="mute">原 2.60%</span></a>
+<a href="stocks/9933.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">9933 中鼎 <span class="mute">原 2.45%</span></a>
+<a href="stocks/1326.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1326 台化 <span class="mute">原 2.15%</span></a>
+<a href="stocks/1560.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1560 中砂 <span class="mute">原 2.07%</span></a>
+<a href="stocks/8415.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8415 大國鋼 <span class="mute">原 1.86%</span></a>
+<a href="stocks/3653.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3653 健策 <span class="mute">原 1.75%</span></a>
+<a href="stocks/2006.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2006 東和鋼鐵 <span class="mute">原 1.73%</span></a>
+<a href="stocks/1802.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1802 台玻 <span class="mute">原 1.72%</span></a>
+<a href="stocks/6271.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6271 同欣電子 <span class="mute">原 1.72%</span></a>
+<a href="stocks/3044.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3044 健鼎科技 <span class="mute">原 1.68%</span></a>
+<a href="stocks/2609.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2609 陽明 <span class="mute">原 1.59%</span></a>
+<a href="stocks/6446.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6446 藥華醫藥 <span class="mute">原 1.55%</span></a>
+<a href="stocks/3293.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3293 鈊象 <span class="mute">原 1.54%</span></a>
+<a href="stocks/2412.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2412 中華電 <span class="mute">原 1.48%</span></a>
+<a href="stocks/6670.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6670 復盛應用 <span class="mute">原 1.45%</span></a>
+<a href="stocks/3017.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3017 奇鋐 <span class="mute">原 1.42%</span></a>
+<a href="stocks/6672.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6672 騰輝電子-KY <span class="mute">原 1.42%</span></a>
+<a href="stocks/2882.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2882 國泰金 <span class="mute">原 1.41%</span></a>
+<a href="stocks/2881.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2881 富邦金控 <span class="mute">原 1.35%</span></a>
+<a href="stocks/2885.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2885 元大金 <span class="mute">原 1.29%</span></a>
+<a href="stocks/2891.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2891 中信金 <span class="mute">原 1.24%</span></a>
+<a href="stocks/2404.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2404 漢唐 <span class="mute">原 1.11%</span></a>
+<a href="stocks/2383.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2383 台光電子 <span class="mute">原 1.08%</span></a>
+<a href="stocks/4576.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">4576 大銀微系統 <span class="mute">原 1.06%</span></a>
+<a href="stocks/6957.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6957 裕慶-KY <span class="mute">原 1.03%</span></a>
+<a href="stocks/2464.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2464 盟立 <span class="mute">原 1.01%</span></a>
+<a href="stocks/6782.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6782 視陽 <span class="mute">原 0.95%</span></a>
+<a href="stocks/8099.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8099 大世科 <span class="mute">原 0.95%</span></a>
+<a href="stocks/2597.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2597 潤弘精密 <span class="mute">原 0.94%</span></a>
+<a href="stocks/3105.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3105 穩懋 <span class="mute">原 0.93%</span></a>
+<a href="stocks/2317.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2317 鴻海 <span class="mute">原 0.92%</span></a>
+<a href="stocks/1409.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1409 新纖 <span class="mute">原 0.90%</span></a>
+<a href="stocks/6214.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6214 精誠資訊 <span class="mute">原 0.88%</span></a>
+<a href="stocks/2357.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2357 華碩 <span class="mute">原 0.86%</span></a>
+<a href="stocks/6691.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6691 洋基工程 <span class="mute">原 0.86%</span></a>
+<a href="stocks/8021.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8021 尖點 <span class="mute">原 0.84%</span></a>
+<a href="stocks/2466.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2466 冠西 <span class="mute">原 0.83%</span></a>
+<a href="stocks/2377.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2377 微星 <span class="mute">原 0.81%</span></a>
+<a href="stocks/2408.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2408 南亞科 <span class="mute">原 0.81%</span></a>
+<a href="stocks/6223.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6223 旺矽 <span class="mute">原 0.81%</span></a>
+<a href="stocks/1709.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1709 和益 <span class="mute">原 0.80%</span></a>
+<a href="stocks/2313.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2313 華通 <span class="mute">原 0.80%</span></a>
+<a href="stocks/2355.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2355 敬鵬 <span class="mute">原 0.80%</span></a>
+<a href="stocks/3231.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3231 緯創 <span class="mute">原 0.80%</span></a>
+<a href="stocks/6770.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6770 力積電 <span class="mute">原 0.80%</span></a>
+<a href="stocks/2409.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2409 友達 <span class="mute">原 0.79%</span></a>
+<a href="stocks/3149.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3149 正達國際 <span class="mute">原 0.79%</span></a>
+<a href="stocks/3693.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3693 營邦 <span class="mute">原 0.78%</span></a>
+<a href="stocks/7711.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">7711 永擎 <span class="mute">原 0.74%</span></a>
+<a href="stocks/1476.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1476 儒鴻 <span class="mute">原 0.73%</span></a>
+<a href="stocks/3045.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3045 台灣大 <span class="mute">原 0.73%</span></a>
+<a href="stocks/3167.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3167 大量 <span class="mute">原 0.72%</span></a>
+<a href="stocks/3189.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3189 景碩科技 <span class="mute">原 0.72%</span></a>
+<a href="stocks/2368.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2368 金像電子 <span class="mute">原 0.71%</span></a>
+<a href="stocks/2892.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2892 第一金 <span class="mute">原 0.71%</span></a>
+<a href="stocks/3374.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3374 精材 <span class="mute">原 0.71%</span></a>
+<a href="stocks/8464.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8464 億豐工業 <span class="mute">原 0.71%</span></a>
+<a href="stocks/8996.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8996 高力 <span class="mute">原 0.71%</span></a>
+<a href="stocks/1216.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1216 統一 <span class="mute">原 0.70%</span></a>
+<a href="stocks/2884.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2884 玉山金控 <span class="mute">原 0.70%</span></a>
+<a href="stocks/4904.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">4904 遠傳 <span class="mute">原 0.70%</span></a>
+<a href="stocks/6526.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6526 達發 <span class="mute">原 0.70%</span></a>
+<a href="stocks/2886.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2886 兆豐金控 <span class="mute">原 0.69%</span></a>
+<a href="stocks/3406.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3406 玉晶光 <span class="mute">原 0.69%</span></a>
+<a href="stocks/5876.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">5876 上海商銀 <span class="mute">原 0.68%</span></a>
+<a href="stocks/2207.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2207 和泰 <span class="mute">原 0.67%</span></a>
+<a href="stocks/2637.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2637 慧洋-KY <span class="mute">原 0.64%</span></a>
+<a href="stocks/2880.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2880 華南金控 <span class="mute">原 0.63%</span></a>
+<a href="stocks/2379.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2379 瑞昱 <span class="mute">原 0.62%</span></a>
+<a href="stocks/9917.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">9917 中保 <span class="mute">原 0.52%</span></a>
+<a href="stocks/3665.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3665 貿聯-KY <span class="mute">原 0.51%</span></a>
+<a href="stocks/4958.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">4958 臻鼎-KY <span class="mute">原 0.50%</span></a>
+<a href="stocks/2345.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2345 智邦 <span class="mute">原 0.46%</span></a>
+<a href="stocks/2455.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2455 全新 <span class="mute">原 0.43%</span></a>
+<a href="stocks/2449.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2449 京元電子 <span class="mute">原 0.29%</span></a>
+<a href="stocks/3264.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3264 欣銓 <span class="mute">原 0.26%</span></a>
+<a href="stocks/3008.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3008 大立光電 <span class="mute">原 0.19%</span></a>
+<a href="stocks/3037.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3037 欣興 <span class="mute">原 0.14%</span></a>
+<a href="stocks/5903.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">5903 全家商店 <span class="mute">原 0.11%</span></a>
+<a href="stocks/6531.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6531 愛普科技 <span class="mute">原 0.04%</span></a>
 </div></div>
-<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00988A.html" style="font-weight:600">00988A</a> <span class="mute" style="font-size:12px">主動統一全球創新</span></div><span class="pill pill-cut">-1 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
-<a href="stocks/2330.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2330 台積電 <span class="mute">原 0.94%</span></a>
+<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00985A.html" style="font-weight:600">00985A</a> <span class="mute" style="font-size:12px">主動野村台灣50</span></div><span class="pill pill-cut">-50 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
+<a href="stocks/2330.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2330 台灣積體電路製造 <span class="mute">原 12.33%</span></a>
+<a href="stocks/3036.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3036 文曄科技 <span class="mute">原 4.15%</span></a>
+<a href="stocks/2383.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2383 台光電子材料 <span class="mute">原 3.63%</span></a>
+<a href="stocks/3711.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3711 日月光投資控股 <span class="mute">原 3.48%</span></a>
+<a href="stocks/2303.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2303 聯華電子 <span class="mute">原 3.07%</span></a>
+<a href="stocks/2059.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2059 川湖科技 <span class="mute">原 3.05%</span></a>
+<a href="stocks/3037.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3037 欣興電子 <span class="mute">原 3.05%</span></a>
+<a href="stocks/6531.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6531 愛普科技 <span class="mute">原 2.96%</span></a>
+<a href="stocks/6669.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6669 緯穎科技服務 <span class="mute">原 2.94%</span></a>
+<a href="stocks/6442.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6442 光紅建聖 <span class="mute">原 2.66%</span></a>
+<a href="stocks/2345.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2345 智邦科技 <span class="mute">原 2.58%</span></a>
+<a href="stocks/3653.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3653 健策精密工業 <span class="mute">原 2.51%</span></a>
+<a href="stocks/2327.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2327 國巨 <span class="mute">原 2.36%</span></a>
+<a href="stocks/7769.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">7769 鴻勁精密 <span class="mute">原 2.25%</span></a>
+<a href="stocks/6488.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6488 環球晶圓 <span class="mute">原 2.19%</span></a>
+<a href="stocks/3081.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3081 聯亞光電工業 <span class="mute">原 2.12%</span></a>
+<a href="stocks/2376.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2376 技嘉科技 <span class="mute">原 1.97%</span></a>
+<a href="stocks/2454.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2454 聯發科技 <span class="mute">原 1.97%</span></a>
+<a href="stocks/3665.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3665 貿聯控股（BizLink Holding In <span class="mute">原 1.96%</span></a>
+<a href="stocks/3008.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3008 大立光電 <span class="mute">原 1.84%</span></a>
+<a href="stocks/3702.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3702 大聯大控股 <span class="mute">原 1.84%</span></a>
+<a href="stocks/2317.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2317 鴻海精密工業 <span class="mute">原 1.81%</span></a>
+<a href="stocks/2368.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2368 金像電子（股）公司 <span class="mute">原 1.78%</span></a>
+<a href="stocks/3017.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3017 奇鋐科技 <span class="mute">原 1.62%</span></a>
+<a href="stocks/6285.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6285 啟碁科技 <span class="mute">原 1.58%</span></a>
+<a href="stocks/3189.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3189 景碩科技 <span class="mute">原 1.53%</span></a>
+<a href="stocks/2344.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2344 華邦電子 <span class="mute">原 1.48%</span></a>
+<a href="stocks/2308.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2308 台達電子工業 <span class="mute">原 1.42%</span></a>
+<a href="stocks/8046.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8046 南亞電路板 <span class="mute">原 1.32%</span></a>
+<a href="stocks/6446.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6446 藥華醫藥 <span class="mute">原 1.26%</span></a>
+<a href="stocks/7750.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">7750 新代科技 <span class="mute">原 1.21%</span></a>
+<a href="stocks/3105.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3105 穩懋半導體 <span class="mute">原 1.17%</span></a>
+<a href="stocks/6526.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6526 達發科技 <span class="mute">原 1.12%</span></a>
+<a href="stocks/1802.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1802 台灣玻璃工業 <span class="mute">原 1.06%</span></a>
+<a href="stocks/1605.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1605 華新麗華 <span class="mute">原 0.99%</span></a>
+<a href="stocks/2408.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2408 南亞科技 <span class="mute">原 0.94%</span></a>
+<a href="stocks/1101.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1101 臺灣水泥 <span class="mute">原 0.89%</span></a>
+<a href="stocks/8996.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8996 高力熱處理工業 <span class="mute">原 0.83%</span></a>
+<a href="stocks/3661.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3661 世芯電子 <span class="mute">原 0.71%</span></a>
+<a href="stocks/3491.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3491 昇達科技 <span class="mute">原 0.56%</span></a>
+<a href="stocks/2027.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2027 大成不銹鋼工業 <span class="mute">原 0.51%</span></a>
+<a href="stocks/2603.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2603 長榮海運 <span class="mute">原 0.50%</span></a>
+<a href="stocks/2609.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2609 陽明海運 <span class="mute">原 0.50%</span></a>
+<a href="stocks/2610.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2610 中華航空 <span class="mute">原 0.49%</span></a>
+<a href="stocks/1216.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1216 統一企業 <span class="mute">原 0.48%</span></a>
+<a href="stocks/3231.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3231 緯創資通 <span class="mute">原 0.48%</span></a>
+<a href="stocks/4904.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">4904 遠傳電信 <span class="mute">原 0.19%</span></a>
+<a href="stocks/2412.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2412 中華電信 <span class="mute">原 0.18%</span></a>
+<a href="stocks/2377.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2377 微星科技 <span class="mute">原 0.09%</span></a>
+<a href="stocks/1402.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1402 遠東新世紀 <span class="mute">原 0.02%</span></a>
 </div></div>
-<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00998A.html" style="font-weight:600">00998A</a> <span class="mute" style="font-size:12px">主動復華金融股息</span></div><span class="pill pill-cut">-1 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
-<a href="stocks/7167.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">7167 Mebuki金融集團公司 <span class="mute">原 0.61%</span></a>
+<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00991A.html" style="font-weight:600">00991A</a> <span class="mute" style="font-size:12px">主動復華未來50</span></div><span class="pill pill-cut">-51 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
+<a href="stocks/2330.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2330 台灣積體 <span class="mute">原 15.73%</span></a>
+<a href="stocks/2383.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2383 台光電子 <span class="mute">原 10.18%</span></a>
+<a href="stocks/2454.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2454 聯發科技 <span class="mute">原 8.52%</span></a>
+<a href="stocks/3017.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3017 奇鋐科技 <span class="mute">原 8.04%</span></a>
+<a href="stocks/3037.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3037 欣興電子 <span class="mute">原 6.85%</span></a>
+<a href="stocks/1303.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1303 南亞塑膠 <span class="mute">原 6.53%</span></a>
+<a href="stocks/2059.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2059 川湖科技 <span class="mute">原 6.32%</span></a>
+<a href="stocks/3711.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3711 日月光投 <span class="mute">原 4.60%</span></a>
+<a href="stocks/3653.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3653 健策精密 <span class="mute">原 4.22%</span></a>
+<a href="stocks/3189.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3189 景碩科技 <span class="mute">原 4.18%</span></a>
+<a href="stocks/8046.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8046 南亞電路 <span class="mute">原 3.89%</span></a>
+<a href="stocks/2345.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2345 智邦科技 <span class="mute">原 3.60%</span></a>
+<a href="stocks/5274.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">5274 信驊科技 <span class="mute">原 3.58%</span></a>
+<a href="stocks/6223.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6223 旺矽科技 <span class="mute">原 3.50%</span></a>
+<a href="stocks/3529.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3529 力旺電子 <span class="mute">原 1.82%</span></a>
+<a href="stocks/2368.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2368 金像電子 <span class="mute">原 0.46%</span></a>
+<a href="stocks/2395.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2395 研華股份 <span class="mute">原 0.32%</span></a>
+<a href="stocks/2603.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2603 長榮海運 <span class="mute">原 0.29%</span></a>
+<a href="stocks/3293.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3293 鈊象電子 <span class="mute">原 0.29%</span></a>
+<a href="stocks/2308.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2308 台達電子 <span class="mute">原 0.28%</span></a>
+<a href="stocks/2313.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2313 華通電腦 <span class="mute">原 0.28%</span></a>
+<a href="stocks/6669.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6669 緯穎科技 <span class="mute">原 0.27%</span></a>
+<a href="stocks/4958.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">4958 臻鼎-KY <span class="mute">原 0.27%</span></a>
+<a href="stocks/1477.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1477 聚陽實業 <span class="mute">原 0.26%</span></a>
+<a href="stocks/2404.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2404 漢唐集成 <span class="mute">原 0.26%</span></a>
+<a href="stocks/3665.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3665 貿聯-KY <span class="mute">原 0.25%</span></a>
+<a href="stocks/2618.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2618 長榮航空 <span class="mute">原 0.25%</span></a>
+<a href="stocks/1476.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1476 儒鴻企業 <span class="mute">原 0.25%</span></a>
+<a href="stocks/2382.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2382 廣達電腦 <span class="mute">原 0.10%</span></a>
+<a href="stocks/3231.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3231 緯創資通 <span class="mute">原 0.10%</span></a>
+<a href="stocks/2317.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2317 鴻海精密 <span class="mute">原 0.10%</span></a>
+<a href="stocks/6446.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6446 藥華醫藥 <span class="mute">原 0.00%</span></a>
+<a href="stocks/8299.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8299 群聯電子 <span class="mute">原 0.00%</span></a>
+<a href="stocks/2881.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2881 富邦金融 <span class="mute">原 0.00%</span></a>
+<a href="stocks/2882.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2882 國泰金融 <span class="mute">原 0.00%</span></a>
+<a href="stocks/5347.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">5347 世界先進 <span class="mute">原 0.00%</span></a>
+<a href="stocks/2303.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2303 聯華電子 <span class="mute">原 0.00%</span></a>
+<a href="stocks/2408.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2408 南亞科技 <span class="mute">原 0.00%</span></a>
+<a href="stocks/2855.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2855 統一綜合 <span class="mute">原 0.00%</span></a>
+<a href="stocks/2880.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2880 華南金融 <span class="mute">原 0.00%</span></a>
+<a href="stocks/2885.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2885 元大金融 <span class="mute">原 0.00%</span></a>
+<a href="stocks/2891.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2891 中國信託 <span class="mute">原 0.00%</span></a>
+<a href="stocks/3044.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3044 健鼎科技 <span class="mute">原 0.00%</span></a>
+<a href="stocks/6505.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6505 台塑石化 <span class="mute">原 0.00%</span></a>
+<a href="stocks/1216.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1216 統一企業 <span class="mute">原 0.00%</span></a>
+<a href="stocks/2412.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2412 中華電信 <span class="mute">原 0.00%</span></a>
+<a href="stocks/2883.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2883 凱基金融 <span class="mute">原 0.00%</span></a>
+<a href="stocks/2887.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2887 台新新光 <span class="mute">原 0.00%</span></a>
+<a href="stocks/2890.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2890 永豐金融 <span class="mute">原 0.00%</span></a>
+<a href="stocks/3045.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3045 台灣大哥 <span class="mute">原 0.00%</span></a>
+<a href="stocks/4904.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">4904 遠傳電信 <span class="mute">原 0.00%</span></a>
+</div></div>
+<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00992A.html" style="font-weight:600">00992A</a> <span class="mute" style="font-size:12px">主動群益科技創新</span></div><span class="pill pill-cut">-2 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
+<a href="stocks/2408.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2408 南亞科 <span class="mute">原 1.05%</span></a>
+<a href="stocks/2376.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2376 技嘉 <span class="mute">原 0.29%</span></a>
+</div></div>
+<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00993A.html" style="font-weight:600">00993A</a> <span class="mute" style="font-size:12px">主動安聯台灣</span></div><span class="pill pill-cut">-50 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
+<a href="stocks/2330.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2330 台積電 <span class="mute">原 12.21%</span></a>
+<a href="stocks/2383.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2383 台光電子 <span class="mute">原 9.42%</span></a>
+<a href="stocks/3105.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3105 穩懋 <span class="mute">原 6.10%</span></a>
+<a href="stocks/3491.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3491 昇達科技 <span class="mute">原 6.03%</span></a>
+<a href="stocks/3443.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3443 創意電子 <span class="mute">原 4.26%</span></a>
+<a href="stocks/3037.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3037 欣興 <span class="mute">原 4.19%</span></a>
+<a href="stocks/3711.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3711 日月光投控 <span class="mute">原 3.81%</span></a>
+<a href="stocks/1303.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1303 南亞 <span class="mute">原 3.76%</span></a>
+<a href="stocks/3189.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3189 景碩科技 <span class="mute">原 3.72%</span></a>
+<a href="stocks/6223.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6223 旺矽 <span class="mute">原 2.81%</span></a>
+<a href="stocks/2408.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2408 南亞科 <span class="mute">原 2.77%</span></a>
+<a href="stocks/3653.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3653 健策 <span class="mute">原 2.69%</span></a>
+<a href="stocks/3017.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3017 奇鋐 <span class="mute">原 2.67%</span></a>
+<a href="stocks/3665.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3665 貿聯-KY <span class="mute">原 2.66%</span></a>
+<a href="stocks/8046.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8046 南電 <span class="mute">原 2.23%</span></a>
+<a href="stocks/2344.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2344 華邦電子 <span class="mute">原 2.21%</span></a>
+<a href="stocks/2059.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2059 川湖 <span class="mute">原 2.20%</span></a>
+<a href="stocks/2454.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2454 聯發科 <span class="mute">原 2.04%</span></a>
+<a href="stocks/5274.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">5274 信驊科技 <span class="mute">原 1.87%</span></a>
+<a href="stocks/8299.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8299 群聯電子 <span class="mute">原 1.46%</span></a>
+<a href="stocks/6505.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6505 台塑石化 <span class="mute">原 1.25%</span></a>
+<a href="stocks/3081.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3081 聯亞光電 <span class="mute">原 1.21%</span></a>
+<a href="stocks/2368.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2368 金像電子 <span class="mute">原 1.08%</span></a>
+<a href="stocks/2395.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2395 研華 <span class="mute">原 0.88%</span></a>
+<a href="stocks/3406.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3406 玉晶光 <span class="mute">原 0.84%</span></a>
+<a href="stocks/6274.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6274 台燿 <span class="mute">原 0.72%</span></a>
+<a href="stocks/2345.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2345 智邦 <span class="mute">原 0.71%</span></a>
+<a href="stocks/4958.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">4958 臻鼎-KY <span class="mute">原 0.66%</span></a>
+<a href="stocks/3008.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3008 大立光電 <span class="mute">原 0.64%</span></a>
+<a href="stocks/6805.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6805 富世達 <span class="mute">原 0.63%</span></a>
+<a href="stocks/8996.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8996 高力 <span class="mute">原 0.60%</span></a>
+<a href="stocks/2303.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2303 聯電 <span class="mute">原 0.58%</span></a>
+<a href="stocks/3231.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3231 緯創 <span class="mute">原 0.53%</span></a>
+<a href="stocks/6285.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6285 啟碁科技 <span class="mute">原 0.50%</span></a>
+<a href="stocks/6446.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6446 藥華醫藥 <span class="mute">原 0.48%</span></a>
+<a href="stocks/3702.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3702 大聯大 <span class="mute">原 0.40%</span></a>
+<a href="stocks/2885.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2885 元大金 <span class="mute">原 0.39%</span></a>
+<a href="stocks/3044.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3044 健鼎科技 <span class="mute">原 0.34%</span></a>
+<a href="stocks/6669.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6669 緯穎 <span class="mute">原 0.34%</span></a>
+<a href="stocks/2049.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2049 上銀科技 <span class="mute">原 0.33%</span></a>
+<a href="stocks/2308.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2308 台達電子 <span class="mute">原 0.33%</span></a>
+<a href="stocks/2455.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2455 全新 <span class="mute">原 0.33%</span></a>
+<a href="stocks/6510.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6510 精測 <span class="mute">原 0.32%</span></a>
+<a href="stocks/2883.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2883 凱基金控 <span class="mute">原 0.27%</span></a>
+<a href="stocks/2027.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2027 大成鋼 <span class="mute">原 0.23%</span></a>
+<a href="stocks/3036.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3036 文曄 <span class="mute">原 0.23%</span></a>
+<a href="stocks/8021.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8021 尖點 <span class="mute">原 0.23%</span></a>
+<a href="stocks/2603.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2603 長榮海運 <span class="mute">原 0.17%</span></a>
+<a href="stocks/2881.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2881 富邦金控 <span class="mute">原 0.16%</span></a>
+<a href="stocks/7750.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">7750 新代 <span class="mute">原 0.13%</span></a>
+</div></div>
+<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00994A.html" style="font-weight:600">00994A</a> <span class="mute" style="font-size:12px">主動第一金台股優</span></div><span class="pill pill-cut">-2 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
+<a href="stocks/2308.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2308 台達電 <span class="mute">原 1.52%</span></a>
+<a href="stocks/2301.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2301 光寶科 <span class="mute">原 0.69%</span></a>
+</div></div>
+<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00998A.html" style="font-weight:600">00998A</a> <span class="mute" style="font-size:12px">主動復華金融股息</span></div><span class="pill pill-cut">-42 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
+<a href="stocks/UCG.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">UCG 裕信銀行 <span class="mute">原 7.78%</span></a>
+<a href="stocks/ALPHA.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">ALPHA Alpha Bank SA <span class="mute">原 4.71%</span></a>
+<a href="stocks/ISP.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">ISP 聯合聖保羅銀行 <span class="mute">原 4.50%</span></a>
+<a href="stocks/BAMI.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">BAMI BPM銀行股份公司 <span class="mute">原 4.47%</span></a>
+<a href="stocks/EUROB.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">EUROB Eurobank SA <span class="mute">原 3.87%</span></a>
+<a href="stocks/AGS.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">AGS Ageas <span class="mute">原 3.76%</span></a>
+<a href="stocks/ADM.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">ADM Admiral集團公開有限公司 <span class="mute">原 3.71%</span></a>
+<a href="stocks/BOCHGR.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">BOCHGR 賽普勒斯銀行控股公開有限公司 <span class="mute">原 3.56%</span></a>
+<a href="stocks/ETE.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">ETE 希臘國家銀行 <span class="mute">原 2.92%</span></a>
+<a href="stocks/AGN.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">AGN 荷蘭保險公司 <span class="mute">原 2.91%</span></a>
+<a href="stocks/ARR.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">ARR 亞幕住宅不動產投資信託公司 <span class="mute">原 2.65%</span></a>
+<a href="stocks/ENX.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">ENX 泛歐交易所 <span class="mute">原 2.40%</span></a>
+<a href="stocks/STAN.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">STAN 渣打集團有限公司 <span class="mute">原 2.29%</span></a>
+<a href="stocks/JPM.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">JPM 摩根大通銀行 <span class="mute">原 2.28%</span></a>
+<a href="stocks/BLK.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">BLK 貝萊德公司 <span class="mute">原 2.19%</span></a>
+<a href="stocks/EQH.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">EQH 公平控股公司 <span class="mute">原 2.17%</span></a>
+<a href="stocks/V.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">V 威士卡 <span class="mute">原 2.16%</span></a>
+<a href="stocks/ABN.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">ABN 荷蘭銀行公眾有限公司 <span class="mute">原 2.12%</span></a>
+<a href="stocks/TPEIR.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">TPEIR Piraeus Bank SA <span class="mute">原 1.86%</span></a>
+<a href="stocks/8411.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8411 瑞穗金融集團 <span class="mute">原 1.69%</span></a>
+<a href="stocks/8725.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8725 MS&AD保險集團控股公司 <span class="mute">原 1.68%</span></a>
+<a href="stocks/ICE.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">ICE 洲際交易所 <span class="mute">原 1.59%</span></a>
+<a href="stocks/8766.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8766 東京海上控股 <span class="mute">原 1.55%</span></a>
+<a href="stocks/VCTR.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">VCTR Victory Capital Holdings Inc <span class="mute">原 1.50%</span></a>
+<a href="stocks/TRV.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">TRV 旅行者保險公司 <span class="mute">原 1.49%</span></a>
+<a href="stocks/ALV.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">ALV 安聯集團 <span class="mute">原 1.36%</span></a>
+<a href="stocks/AMUN.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">AMUN 東方匯理資產管理有限責任公司 <span class="mute">原 1.34%</span></a>
+<a href="stocks/ASRNL.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">ASRNL ASR荷蘭公眾有限公司 <span class="mute">原 1.32%</span></a>
+<a href="stocks/8331.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8331 千葉銀行有限公司 <span class="mute">原 1.29%</span></a>
+<a href="stocks/8630.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8630 損保控股公司 <span class="mute">原 1.18%</span></a>
+<a href="stocks/SDLF.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">SDLF 標準人壽公開有限公司 <span class="mute">原 1.13%</span></a>
+<a href="stocks/8309.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8309 三井住友信託集團公司 <span class="mute">原 1.07%</span></a>
+<a href="stocks/UNI.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">UNI Unipol保險股份公司 <span class="mute">原 1.01%</span></a>
+<a href="stocks/DBS.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">DBS 星展集團控股有限公司 <span class="mute">原 1.01%</span></a>
+<a href="stocks/BNY.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">BNY 紐約梅隆銀行 <span class="mute">原 0.98%</span></a>
+<a href="stocks/CBOE.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">CBOE 芝加哥選擇權交易所全球市場公 <span class="mute">原 0.97%</span></a>
+<a href="stocks/G.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">G 忠意保險股份公司 <span class="mute">原 0.97%</span></a>
+<a href="stocks/CS.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">CS 安盛有限責任公司 <span class="mute">原 0.97%</span></a>
+<a href="stocks/GLE.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">GLE 法國興業銀行股份有限公司 <span class="mute">原 0.95%</span></a>
+<a href="stocks/CHYM.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">CHYM Chime Financial Inc <span class="mute">原 0.76%</span></a>
+<a href="stocks/8750.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8750 第一生命集團公司 <span class="mute">原 0.73%</span></a>
+<a href="stocks/2882.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2882 國泰金融 <span class="mute">原 0.29%</span></a>
+</div></div>
+<div style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div><a href="etfs/00999A.html" style="font-weight:600">00999A</a> <span class="mute" style="font-size:12px">主動野村臺灣高息</span></div><span class="pill pill-cut">-59 檔</span></div><div style="display:flex;flex-wrap:wrap;gap:6px">
+<a href="stocks/2330.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2330 台灣積體電路製造 <span class="mute">原 6.81%</span></a>
+<a href="stocks/2454.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2454 聯發科技 <span class="mute">原 4.55%</span></a>
+<a href="stocks/3653.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3653 健策精密工業 <span class="mute">原 3.72%</span></a>
+<a href="stocks/2383.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2383 台光電子材料 <span class="mute">原 3.51%</span></a>
+<a href="stocks/2382.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2382 廣達電腦 <span class="mute">原 3.23%</span></a>
+<a href="stocks/2059.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2059 川湖科技 <span class="mute">原 3.11%</span></a>
+<a href="stocks/2603.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2603 長榮海運 <span class="mute">原 2.73%</span></a>
+<a href="stocks/3037.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3037 欣興電子 <span class="mute">原 2.37%</span></a>
+<a href="stocks/1303.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1303 南亞塑膠工業 <span class="mute">原 2.30%</span></a>
+<a href="stocks/2887.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2887 台新新光金融控股 <span class="mute">原 2.13%</span></a>
+<a href="stocks/2357.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2357 華碩電腦 <span class="mute">原 2.10%</span></a>
+<a href="stocks/2884.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2884 玉山金融控股 <span class="mute">原 1.96%</span></a>
+<a href="stocks/6669.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6669 緯穎科技服務 <span class="mute">原 1.95%</span></a>
+<a href="stocks/3008.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3008 大立光電 <span class="mute">原 1.92%</span></a>
+<a href="stocks/3017.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3017 奇鋐科技 <span class="mute">原 1.80%</span></a>
+<a href="stocks/3529.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3529 力旺電子 <span class="mute">原 1.78%</span></a>
+<a href="stocks/2308.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2308 台達電子工業 <span class="mute">原 1.75%</span></a>
+<a href="stocks/7769.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">7769 鴻勁精密 <span class="mute">原 1.75%</span></a>
+<a href="stocks/2885.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2885 元大金融控股 <span class="mute">原 1.73%</span></a>
+<a href="stocks/2886.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2886 兆豐金融控股 <span class="mute">原 1.72%</span></a>
+<a href="stocks/2618.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2618 長榮航空 <span class="mute">原 1.66%</span></a>
+<a href="stocks/6223.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6223 旺矽科技 <span class="mute">原 1.59%</span></a>
+<a href="stocks/2892.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2892 第一金融控股 <span class="mute">原 1.53%</span></a>
+<a href="stocks/3081.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3081 聯亞光電工業 <span class="mute">原 1.52%</span></a>
+<a href="stocks/3044.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3044 健鼎科技 <span class="mute">原 1.51%</span></a>
+<a href="stocks/8069.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8069 元太科技工業 <span class="mute">原 1.51%</span></a>
+<a href="stocks/6121.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6121 新普科技 <span class="mute">原 1.50%</span></a>
+<a href="stocks/2368.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2368 金像電子（股）公司 <span class="mute">原 1.46%</span></a>
+<a href="stocks/2890.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2890 永豐金融控股 <span class="mute">原 1.44%</span></a>
+<a href="stocks/2880.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2880 華南金融控股 <span class="mute">原 1.40%</span></a>
+<a href="stocks/3293.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3293 鈊象電子 <span class="mute">原 1.39%</span></a>
+<a href="stocks/3443.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3443 創意電子 <span class="mute">原 1.32%</span></a>
+<a href="stocks/3702.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3702 大聯大控股 <span class="mute">原 1.30%</span></a>
+<a href="stocks/4904.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">4904 遠傳電信 <span class="mute">原 1.25%</span></a>
+<a href="stocks/2451.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2451 創見資訊 <span class="mute">原 1.17%</span></a>
+<a href="stocks/2345.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2345 智邦科技 <span class="mute">原 1.16%</span></a>
+<a href="stocks/6515.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6515 穎崴科技 <span class="mute">原 1.16%</span></a>
+<a href="stocks/5274.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">5274 信驊科技 <span class="mute">原 1.14%</span></a>
+<a href="stocks/1590.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">1590 亞德客國際集團 <span class="mute">原 1.09%</span></a>
+<a href="stocks/5904.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">5904 寶雅國際 <span class="mute">原 1.08%</span></a>
+<a href="stocks/3026.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3026 禾伸堂企業 <span class="mute">原 1.02%</span></a>
+<a href="stocks/2027.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2027 大成不銹鋼工業 <span class="mute">原 0.96%</span></a>
+<a href="stocks/2441.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">2441 超豐電子 <span class="mute">原 0.96%</span></a>
+<a href="stocks/3706.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3706 神達控股 <span class="mute">原 0.93%</span></a>
+<a href="stocks/3264.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3264 欣銓科技 <span class="mute">原 0.85%</span></a>
+<a href="stocks/6782.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6782 視陽光學 <span class="mute">原 0.81%</span></a>
+<a href="stocks/3090.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3090 日電貿 <span class="mute">原 0.78%</span></a>
+<a href="stocks/5434.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">5434 崇越科技 <span class="mute">原 0.74%</span></a>
+<a href="stocks/6257.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6257 矽格 <span class="mute">原 0.71%</span></a>
+<a href="stocks/3665.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3665 貿聯控股（BizLink Holding In <span class="mute">原 0.70%</span></a>
+<a href="stocks/6781.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6781 AES Holding Co Ltd <span class="mute">原 0.69%</span></a>
+<a href="stocks/6805.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6805 富世達 <span class="mute">原 0.69%</span></a>
+<a href="stocks/8046.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">8046 南亞電路板 <span class="mute">原 0.69%</span></a>
+<a href="stocks/3563.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3563 牧德科技 <span class="mute">原 0.59%</span></a>
+<a href="stocks/3131.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">3131 弘塑科技 <span class="mute">原 0.56%</span></a>
+<a href="stocks/9958.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">9958 世紀鋼鐵結構 <span class="mute">原 0.51%</span></a>
+<a href="stocks/6274.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">6274 台燿科技 <span class="mute">原 0.42%</span></a>
+<a href="stocks/9941.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">9941 裕融企業 <span class="mute">原 0.17%</span></a>
+<a href="stocks/4746.html" class="tag" style="background:rgba(248,81,73,.1);color:#f85149;border:1px solid rgba(248,81,73,.2)">4746 台耀化學 <span class="mute">原 0.08%</span></a>
 </div></div>
 </div>
-<div class="foot">資料最新日期 2026-12-11　·
-頁面生成 2026-12-11 10:50 UTC　·
+<div class="foot">資料最新日期 2026-12-12　·
+頁面生成 2026-12-12 02:44 UTC　·
 <a href="https://github.com/Simon99/active-etf-tracker">原始碼</a>　·
 <a href="https://github.com/Simon99/active-etf-tracker/actions">Actions 歷史</a></div>
 </body></html>
